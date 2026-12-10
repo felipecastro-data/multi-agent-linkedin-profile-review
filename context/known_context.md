@@ -21,3 +21,14 @@ findings, red flags, recommendations or next steps about them.
 6. **Do not assume immigration or visa status.** When discussing other
    countries, describe the typical legal route (e.g. digital-nomad visa,
    employer sponsorship) without asserting what he qualifies for.
+7. **WEF Future of Jobs Report 2027 is the current edition.** Published
+   December 2026 (survey of 1,500+ employers, 2027–2032 horizon); it
+   replaces the 2025 edition. weforum.org blocks automated fetches (403),
+   so read the full text Felipe supplied at
+   `data/reference/wef_future_of_jobs_2027.txt` (page markers
+   `=== PAGE n ===`; grep it, don't read it whole). Reading that file counts
+   as opening the source this run. Cite it as publisher "WEF", year "2026",
+   url `https://www.weforum.org/reports/the-future-of-jobs-report-2027/`,
+   and note that it is the copy Felipe supplied. Useful pages: key findings
+   6–7, fastest growing/declining jobs 22–24 (Figures 2.1–2.2), skills
+   chapter 34–63, Colombia profile 135–136.
